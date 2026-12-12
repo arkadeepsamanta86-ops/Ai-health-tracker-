@@ -5,14 +5,6 @@ branches: [ main ]
 jobs:
 run-tasks:
 runs-on: ubuntu-latest
-name: Daily Tasks
-
-on:
-  push:
-    branches:
-      - main
-
-jobs:
   run-tasks:
     runs-on: ubuntu-latest
     steps:
