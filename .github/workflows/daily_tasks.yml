@@ -1,0 +1,25 @@
+name: Daily Tasks
+on:
+push:
+branches: [ main ]
+jobs:
+run-tasks:
+runs-on: ubuntu-latest
+name: Daily Tasks
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  run-tasks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run script
+        run: |
+          python3 Ai-health-tracker.py
+          
